@@ -104,3 +104,66 @@ body{background:#0b1220}
  .hero-actions{gap:12px;flex-wrap:wrap}
  .mode-tabs{gap:5px}.mode-tabs button{padding:7px 9px}
 }
+
+/* ChatGPT-inspired black home layout for SYBANO */
+.chatgpt-shell{background:#000;color:#ececec;min-height:100vh}
+.chatgpt-shell .sidebar{width: min(24.5vw,403px);flex:0 0 min(24.5vw,403px);background:#080808;border-right:1px solid #202020;padding:12px 8px 10px;transition:width .2s,flex-basis .2s}
+.chatgpt-shell .sidebar.collapsed{width:0;flex-basis:0;padding:0;border:0}
+.chatgpt-shell .brand{height:55px;padding:0 11px 13px;gap:0;font:600 21px 'DM Sans';letter-spacing:-.8px}
+.chatgpt-shell .brand-word{color:#f4f4f4}
+.chatgpt-shell .brand .sidebar-search{margin-left:auto}
+.chatgpt-shell .brand .sidebar-collapse{margin-left:4px}
+.panel-icon{width:19px;height:18px;display:flex;gap:3px;border:1.6px solid #a8a8a8;border-radius:4px;padding:2px}
+.panel-icon i:first-child{width:4px;background:#a8a8a8;border-radius:1px}.panel-icon i:last-child{flex:1}
+.chatgpt-shell .primary-nav{display:flex;flex-direction:column;gap:2px}
+.chatgpt-shell .nav-item{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;background:transparent;color:#d0d0d0;font-size:15px;font-weight:400}
+.chatgpt-shell .nav-item.selected,.chatgpt-shell .nav-item:hover{background:#1d1d1d;color:#fff}
+.chatgpt-shell .nav-item svg{color:#bdbdbd}
+.chatgpt-shell .side-scroll{overflow-y:auto;flex:1;margin-top:23px;padding:0 11px}
+.chatgpt-shell .section-label{display:block;color:#aaa;font-size:14px;font-weight:600;letter-spacing:0;padding:22px 0 12px}
+.chatgpt-shell .projects-label{padding-top:35px}
+.chatgpt-shell .recents-label{padding-top:34px}
+.chatgpt-shell .history-item{display:block;width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:11px 0;color:#c6c6c6;font-size:14px;border-radius:0}
+.chatgpt-shell .history-item:hover{background:transparent;color:#fff}
+.chatgpt-shell .muted-side-item{border:0;background:none;color:#777;padding:8px 0;font-size:14px;cursor:pointer}
+.chatgpt-shell .sidebar-bottom{margin-top:auto;padding:8px 8px 0}
+.chatgpt-shell .profile{border:0;background:transparent;margin:0;padding:9px 8px;gap:10px}
+.chatgpt-shell .avatar{width:30px;height:30px;border-radius:50%;background:#697d78;color:#fff;font:600 12px 'DM Sans'}
+.chatgpt-shell .profile strong{font-size:13px;color:#eee}.chatgpt-shell .profile small{font-size:11px;color:#aaa}
+.chatgpt-shell .topbar{height:64px;padding:0 22px;background:#000;border:0}
+.chatgpt-shell .top-actions{gap:22px}
+.chatgpt-shell .upgrade-link{border:0;background:transparent;color:#7eb5ff;display:flex;align-items:center;gap:7px;font:600 14px 'DM Sans';cursor:pointer}
+.chatgpt-shell .upgrade-link svg{fill:#7eb5ff}
+.chatgpt-shell .main-panel{background:#000;overflow:hidden;position:relative}
+.chatgpt-shell .chat-home{height:calc(100vh - 64px);min-height:560px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 30px 36px;position:relative}
+.chatgpt-shell .home-center{width:min(100%,910px);margin-top:-8px}
+.chatgpt-shell .welcome{display:none}
+.chatgpt-shell .home-center h1{text-align:center;font:500 clamp(25px,2vw,30px) 'DM Sans';letter-spacing:-.7px;margin:0 0 39px;color:#ededed}
+.chatgpt-shell .composer{width:100%;max-width:none;min-height:63px;display:flex;align-items:center;gap:13px;padding:7px 10px 7px 17px;margin:0 auto;background:#1b1b1b;border:1px solid #292929;border-radius:34px;box-shadow:none}
+.chatgpt-shell .composer:focus-within{border-color:#444}
+.chatgpt-shell .composer-plus{flex:none;border:0;background:transparent;color:#eee;padding:5px;display:grid;place-items:center;cursor:pointer}
+.chatgpt-shell .composer textarea{flex:1;width:100%;min-width:0;min-height:34px;max-height:140px;resize:vertical;border:0;background:transparent;color:#f5f5f5;padding:7px 0 2px;font:16px 'DM Sans';outline:0}
+.chatgpt-shell .composer textarea::placeholder{color:#a6a6a6}
+.chatgpt-shell .composer-actions{display:flex;align-items:center;gap:13px}
+.chatgpt-shell .think-control{display:flex;align-items:center;gap:7px;border:0;background:transparent;color:#bdbdbd;font:15px 'DM Sans';padding:7px;cursor:pointer}
+.chatgpt-shell .round-tool{display:grid;place-items:center;border:0;background:transparent;color:#e2e2e2;padding:7px;cursor:pointer}
+.chatgpt-shell .voice-send{width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:#e36b2f;color:#fff;cursor:pointer}
+.chatgpt-shell .voice-send:hover{background:#f07a3d}
+.chatgpt-shell .home-shortcuts{display:flex;flex-direction:column;gap:23px;margin:42px 0 0 20px}
+.chatgpt-shell .home-shortcuts button{display:flex;align-items:center;gap:20px;width:max-content;border:0;background:transparent;color:#aaa;font:16px 'DM Sans';cursor:pointer;padding:3px 0}
+.chatgpt-shell .home-shortcuts button:hover{color:#fff}
+.chatgpt-shell .home-shortcuts svg{color:#858585}
+.chatgpt-shell .disclaimer{position:absolute;bottom:8px;margin:0;color:#777;font-size:10px}
+.chatgpt-shell .notice{max-width:none;margin:12px auto 0;border-radius:12px;background:#1b1b1b;border-color:#393939;color:#ddd}
+@media(max-width:760px){
+ .chatgpt-shell .sidebar{position:fixed;z-index:8;inset:0 auto 0 0;width:290px;flex-basis:290px;box-shadow:20px 0 60px #0009}
+ .chatgpt-shell .sidebar.collapsed{transform:translateX(-100%);width:290px;flex-basis:290px;padding:12px 8px;border-right:1px solid #202020}
+ .chatgpt-shell .chat-home{padding:0 16px 38px}
+ .chatgpt-shell .home-center h1{font-size:25px;margin-bottom:28px}
+ .chatgpt-shell .composer{gap:7px;padding-left:10px}
+ .chatgpt-shell .think-control{font-size:0;gap:0}
+ .chatgpt-shell .think-control svg{width:20px;height:20px}
+ .chatgpt-shell .composer-actions{gap:4px}
+ .chatgpt-shell .voice-send{width:39px;height:39px}
+ .chatgpt-shell .home-shortcuts{margin-left:8px}
+}
