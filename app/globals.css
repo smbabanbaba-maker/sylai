@@ -303,3 +303,27 @@ body{background:#0b1220}
  .freeai-shell .tool-btn span{display:none}
  .freeai-shell .help-pill{display:none}
 }
+
+
+/* Conversation layout and responsive streaming composer */
+.chat-active { justify-content: flex-start; }
+.conversation { width: min(820px, calc(100% - 36px)); margin: 42px auto 170px; display: flex; flex-direction: column; gap: 26px; }
+.message { display: flex; align-items: flex-start; gap: 14px; color: #e8edf8; line-height: 1.75; }
+.message-avatar { width: 34px; height: 34px; flex: 0 0 34px; display: grid; place-items: center; border-radius: 50%; background: #202b42; color: #dce8ff; font-weight: 700; }
+.user-message { align-self: flex-end; max-width: 88%; background: rgba(35,47,69,.78); border: 1px solid rgba(154,177,219,.13); padding: 14px 18px; border-radius: 20px; }
+.user-message .message-avatar { display: none; }
+.message-body { min-width: 0; }
+.message-body strong { display: block; font-size: 13px; color: #aebedc; margin-bottom: 5px; }
+.message-body p { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
+.assistant-message .message-avatar { background: linear-gradient(145deg,#293d68,#6b4cb4); box-shadow: 0 0 22px rgba(104,123,255,.2); }
+.streaming-indicator { color: #9aadd0; display: flex; align-items: center; gap: 8px; font-size: 13px; padding-left: 48px; }
+.streaming-indicator svg { animation: sybano-spin 1s linear infinite; }
+.composer-wrap { width: min(820px, calc(100% - 36px)); margin: auto auto 0; }
+.chat-active .composer-wrap { position: sticky; bottom: 12px; }
+.composer button:disabled { opacity: .45; cursor: not-allowed; }
+@keyframes sybano-spin { to { transform: rotate(360deg); } }
+@media (max-width: 700px) {
+  .conversation { width: calc(100% - 24px); margin-top: 24px; }
+  .composer-wrap { width: calc(100% - 20px); }
+  .user-message { max-width: 96%; }
+}
