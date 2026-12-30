@@ -327,3 +327,31 @@ body{background:#0b1220}
   .composer-wrap { width: calc(100% - 20px); }
   .user-message { max-width: 96%; }
 }
+
+.section-shell{min-height:100vh;display:flex;background:#0b1424;color:#edf3fb;font-family:inherit}
+.section-sidebar{width:258px;flex:0 0 258px;display:flex;flex-direction:column;padding:18px 12px;background:#111c32;border-right:1px solid #293750}
+.section-brand{display:flex;align-items:center;gap:9px;padding:4px 8px 24px;color:#f4f7fc;text-decoration:none;font-weight:750;letter-spacing:-.4px}
+.section-brand-mark{width:31px;height:31px;display:grid;place-items:center;border-radius:9px;background:#f2f5fb;color:#17243b}
+.section-brand-ai{font-size:10px;color:#9fb2d1;margin-left:-5px}
+.section-back{display:flex;align-items:center;gap:9px;padding:10px;border-radius:9px;background:#202f49;color:#dce6f6;text-decoration:none;font-size:13px}
+.section-nav-label{padding:26px 10px 9px;color:#8293ae;font-size:10px;letter-spacing:1.2px}
+.section-nav{display:flex;align-items:center;gap:10px;padding:10px;border-radius:8px;color:#aebbd0;text-decoration:none;font-size:12px}
+.section-nav span{width:18px;text-align:center;color:#d4e0f4}.section-nav:hover,.section-nav.active{background:#253650;color:white}
+.section-sidebar-bottom{margin-top:auto;display:flex;align-items:center;gap:8px;padding:12px 8px;color:#8fa2bf;font-size:11px}
+.section-main{flex:1;min-width:0}
+.section-top{height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;border-bottom:1px solid #26354d;color:#b7c5da;font-size:12px}
+.section-top .crumb{color:#eef3fb}.section-top a{display:flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid #354866;border-radius:20px;color:#e9f0fb;text-decoration:none}
+.section-content{width:min(100%,1050px);margin:0 auto;padding:58px 36px}
+.section-heading{display:flex;align-items:center;gap:16px;margin-bottom:30px}
+.section-heading-icon{width:52px;height:52px;display:grid;place-items:center;border:1px solid #3a4e70;border-radius:15px;background:#172741;color:#bcd4ff;font-size:25px}
+.section-heading h1{margin:0 0 6px;font-size:30px;letter-spacing:-1px}.section-heading p{margin:0;color:#a7b6cd;font-size:13px}
+.section-search{height:43px;display:flex;align-items:center;gap:10px;padding:0 13px;border:1px solid #344560;border-radius:12px;background:#121f34;color:#91a5c4;margin-bottom:22px}
+.section-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:#f1f5fb;font:13px inherit}
+.section-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.section-card{min-height:155px;padding:17px;text-align:left;border:1px solid #2c3d59;border-radius:15px;background:linear-gradient(145deg,#172640,#111d31);color:#eaf0fa;cursor:pointer;transition:transform .18s,border-color .18s}
+.section-card:hover{transform:translateY(-2px);border-color:#6785b6}
+.section-card-top{display:flex;justify-content:space-between;color:#a9c6f5}.section-card h2{font-size:15px;margin:13px 0 6px}.section-card p{min-height:34px;margin:0;color:#a9b8ce;font-size:12px;line-height:1.5}
+.section-card-status{display:flex;align-items:center;gap:7px;margin-top:14px;color:#91a5c3;font-size:10px}.section-card-status span{width:6px;height:6px;border-radius:50%;background:#d3a65e}
+.section-detail{position:relative;margin-top:18px;padding:17px 42px 17px 17px;border:1px solid #405779;border-radius:13px;background:#172741;color:#e8f0fb;font-size:13px}.section-detail p{color:#aebdd3;line-height:1.6}.section-detail button{position:absolute;right:12px;top:10px;border:0;background:transparent;color:white;font-size:22px;cursor:pointer}
+.section-footnote{margin-top:40px;color:#7486a3;text-align:center;font-size:10px}
+@media(max-width:760px){.section-sidebar{width:72px;flex-basis:72px;padding:14px 7px}.section-brand{font-size:0;justify-content:center;padding:4px 0 22px}.section-brand-ai,.section-back,.section-nav-label,.section-sidebar-bottom{display:none}.section-nav{justify-content:center;font-size:0;padding:12px 4px}.section-nav span{font-size:17px}.section-content{padding:35px 16px}.section-grid{grid-template-columns:1fr}.section-top{padding:0 14px}.section-heading h1{font-size:24px}.section-heading p{font-size:12px}}
