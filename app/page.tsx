@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState } from "react";\nimport Link from "next/link";
 import { Activity, AudioLines, BookOpen, Bookmark, ChevronDown, CircleHelp, Code2, Folder, Github, Gauge, Menu, MessageSquare, Mic, Plus, Puzzle, Search, Send, Settings2, Sparkles, SquareDashed, Wrench, X, LoaderCircle } from "lucide-react";
 
 type ChatMessage = { role: "user" | "assistant"; content: string };
@@ -82,20 +82,20 @@ export default function Home() {
       <div className="side-tabs"><button className="tab-active" onClick={()=>setActive("Chats")}>Chats</button><button onClick={()=>setActive("Artifacts")}>Artifacts</button></div>
       <nav className="primary-nav">
         <button className="nav-item selected" onClick={newChat}><Plus size={18}/>New Chat</button>
-        <button className="nav-item" onClick={() => setActive("Projects")}><Folder size={18}/>Projects <span className="nav-count">0</span></button>
-        <button className="nav-item" onClick={() => setActive("Scheduled")}><Gauge size={18}/>Scheduled <span className="nav-count">0</span></button>
-        <button className="nav-item" onClick={() => setActive("Plugins")}><Puzzle size={18}/>Plugins</button>
-        <button className="nav-item" onClick={() => setActive("Settings")}><Settings2 size={18}/>Settings</button>
+        <Link className="nav-item" href="/projects"><Folder size={18}/>Projects <span className="nav-count">0</span></Link>
+        <Link className="nav-item" href="/scheduled"><Gauge size={18}/>Scheduled <span className="nav-count">0</span></Link>
+        <Link className="nav-item" href="/plugins"><Puzzle size={18}/>Plugins</Link>
+        <Link className="nav-item" href="/settings"><Settings2 size={18}/>Settings</Link>
       </nav>
       <div className="side-scroll">
         <div className="section-label">Previous 7 Days <span>⌃</span></div>
         {recent.map(item => <button key={item} className="history-item" onClick={() => setActive(item)}><MessageSquare size={14}/><span>{item}</span></button>)}
       </div>
       <div className="sidebar-bottom">
-        <button className="bottom-link" onClick={()=>setActive("Free models")}><Activity size={16}/>Free models</button>
-        <button className="bottom-link" onClick={()=>setActive("Usage today")}><Gauge size={16}/>Usage today</button>
-        <button className="bottom-link" onClick={()=>setActive("Advertise")}><Sparkles size={16}/>Advertise</button>
-        <button className="bottom-link" onClick={()=>setActive("How SYBANO works")}><CircleHelp size={16}/>How SYBANO works</button>
+        <Link className="bottom-link" href="/models"><Activity size={16}/>Free models</Link>
+        <Link className="bottom-link" href="/usage"><Gauge size={16}/>Usage today</Link>
+        <Link className="bottom-link" href="/advertise"><Sparkles size={16}/>Advertise</Link>
+        <Link className="bottom-link" href="/help"><CircleHelp size={16}/>How SYBANO works</Link>
         <div className="profile"><div className="avatar">S</div><div><strong>SYBANO User</strong><small>Personal • Free</small></div><ChevronDown size={16}/></div>
       </div>
     </aside>
