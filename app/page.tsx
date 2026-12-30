@@ -42,7 +42,7 @@ export default function Home() {
       <header className="topbar"><div className="top-left"><button className="icon-btn menu-toggle" onClick={() => setSidebar(!sidebar)} aria-label="Toggle sidebar"><Menu size={20}/></button></div><div className="top-actions"><button className="upgrade-link"><Sparkles size={17}/>Upgrade</button><button className="icon-btn" aria-label="Privacy"><ShieldCheck size={19}/></button></div></header>
       <div className="chat-home">
         <div className="home-center">
-          <h1>Where should we begin?</h1>
+          <div className="floating-bot" aria-hidden="true"><span className="bot-spark bot-spark-a">✦</span><span className="bot-spark bot-spark-b">✧</span><span className="bot-body"><i/><i/></span></div>\n          <h1>What are we building?</h1>
           <form className="composer" onSubmit={submit}>
             <button type="button" className="composer-plus" aria-label="Attach file" onClick={() => setNotice("File attachment will be enabled when storage is connected.")}><Plus size={23}/></button>
             <textarea value={prompt} onChange={e=>{setPrompt(e.target.value);setNotice("");}} placeholder="Ask SYBANO" rows={1}/>
