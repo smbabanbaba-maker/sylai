@@ -5,10 +5,10 @@ export const runtime = "nodejs";
 type ChatMessage = { role: "system" | "user" | "assistant"; content: string };
 
 export async function POST(request: NextRequest) {
-  const apiKey = process.env.OPENAI_API_KEY;
+  const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) {
     return Response.json(
-      { error: "AI provider is not configured. Add OPENAI_API_KEY in the server environment to enable live responses." },
+      { error: "AI provider is not configured. Add GEMINI_API_KEY in the server environment to enable live Gemini responses." },
       { status: 503 }
     );
   }
@@ -28,14 +28,14 @@ export async function POST(request: NextRequest) {
     return Response.json({ error: "One or more messages are invalid." }, { status: 400 });
   }
 
-  const upstream = await fetch("https://api.openai.com/v1/chat/completions", {
+  const upstream = await fetch("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", {
     method: "POST",
     headers: {
       Authorization: `Bearer ${apiKey}`,
       "Content-Type": "application/json",
     },
     body: JSON.stringify({
-      model: body.model || process.env.SYBANO_DEFAULT_MODEL || "gpt-4.1-mini",
+      model: body.model || process.env.SYBANO_DEFAULT_MODEL || "gemini-2.5-flash",
       messages,
       stream: true,
     }),
