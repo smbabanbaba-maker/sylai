@@ -204,3 +204,102 @@ body{background:#0b1220}
  .chatgpt-shell .voice-send{width:37px!important;height:37px!important}
  .chatgpt-shell .home-shortcuts{margin-top:23px!important;padding-left:7px!important}
 }
+
+/* SYBANO final FreeAI-inspired workspace layout */
+.freeai-shell{height:100vh;min-height:650px;overflow:hidden;background:#0b1424;color:#f3f6fc}
+.freeai-shell .sidebar{height:100vh;width:267px;flex:0 0 267px;background:#111c32;border-right:1px solid #26334a;padding:12px 9px 9px;overflow:hidden}
+.freeai-shell .sidebar.collapsed{width:0;flex-basis:0;padding:0;border:0}
+.freeai-shell .brand{height:48px;flex:none;display:flex;align-items:center;gap:9px;padding:0 5px 10px;font:700 19px 'DM Sans';letter-spacing:-.7px}
+.freeai-shell .brand-mark{width:34px;height:34px;border-radius:9px;background:#f4f7ff;color:#17243b;font:700 19px 'DM Sans'}
+.freeai-shell .brand>span{color:#f4f6fa}
+.freeai-shell .sidebar-search{margin-left:auto}.freeai-shell .sidebar-collapse{padding:6px}
+.freeai-shell .side-tabs{height:38px;flex:none;display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#1a2942;border-radius:9px;padding:4px;margin:8px 0 12px}
+.freeai-shell .side-tabs button{border:0;background:transparent;color:#aebbd0;border-radius:7px;font:500 13px 'DM Sans';cursor:pointer}
+.freeai-shell .side-tabs .tab-active{background:#293a56;color:#fff;box-shadow:inset 0 0 0 1px #405575}
+.freeai-shell .primary-nav{flex:none;display:flex;flex-direction:column;gap:3px}
+.freeai-shell .nav-item{height:37px;display:flex;align-items:center;gap:11px;padding:0 10px;border:0;border-radius:9px;background:transparent;color:#e0e7f2;font:500 13px 'DM Sans';white-space:nowrap}
+.freeai-shell .nav-item.selected,.freeai-shell .nav-item:hover{background:#263650;color:#fff}
+.freeai-shell .nav-item svg{color:#d2dbea}
+.freeai-shell .nav-count{margin-left:auto;color:#d8e1ef;font-size:11px}
+.freeai-shell .side-scroll{min-height:0;flex:1;overflow:auto;margin-top:15px;padding:0 7px}
+.freeai-shell .section-label{display:flex;justify-content:space-between;padding:17px 1px 8px;color:#aab8ce;font-size:11px;font-weight:600;letter-spacing:0}
+.freeai-shell .history-item{height:32px;display:flex;align-items:center;gap:8px;padding:0 1px;border:0;border-radius:6px;background:transparent;color:#e2e9f4;font:12px 'DM Sans';white-space:nowrap;text-align:left}
+.freeai-shell .history-item span{overflow:hidden;text-overflow:ellipsis}
+.freeai-shell .history-item:hover{background:#22314a}
+.freeai-shell .sidebar-bottom{flex:none;margin-top:auto;padding:5px 2px 0}
+.freeai-shell .bottom-link{height:30px;width:100%;display:flex;align-items:center;gap:9px;padding:0 7px;border:0;background:transparent;color:#aebbd0;font:12px 'DM Sans';text-align:left;cursor:pointer}
+.freeai-shell .bottom-link:hover{color:white}
+.freeai-shell .profile{height:48px;display:flex;align-items:center;gap:9px;margin-top:7px;padding:6px 7px;border:1px solid #2c3c57;border-radius:11px;background:#0e192c}
+.freeai-shell .avatar{width:30px;height:30px;border-radius:50%;background:#e9eef8;color:#26334a;font:700 12px 'DM Sans'}
+.freeai-shell .profile strong{font-size:11px;color:#f3f6fb}.freeai-shell .profile small{font-size:10px;color:#aebbd0;margin-top:2px}
+.freeai-shell .profile>svg{margin-left:auto;color:#aebbd0}
+.freeai-shell .main-panel{height:100vh;min-width:0;flex:1;overflow:hidden;background:#0b1424}
+.freeai-shell .topbar{height:58px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 17px;background:#0b1424;border:0}
+.freeai-shell .top-left{display:flex;align-items:center;gap:12px;color:#edf2fa;font-size:14px;font-weight:600}
+.freeai-shell .top-actions{display:flex;align-items:center;gap:8px}
+.freeai-shell .model-pill,.freeai-shell .help-pill{height:32px;display:flex;align-items:center;gap:7px;padding:0 11px;border:1px solid #34445e;border-radius:10px;background:#152239;color:#edf3fc;font:500 12px 'DM Sans';cursor:pointer}
+.freeai-shell .help-pill{border-radius:20px}
+.freeai-shell .icon-btn{color:#b8c4d7}
+.freeai-shell .freeai-home{height:calc(100vh - 58px);min-height:0;position:relative;overflow-y:auto;display:flex;flex-direction:column;align-items:center;padding:18px 24px 28px;background:radial-gradient(ellipse at 50% 38%,#111d35 0%,#0b1424 70%)}
+.freeai-shell .freeai-content{width:min(100%,770px);margin:0 auto}
+.freeai-shell .freeai-hero{text-align:center}
+.freeai-shell .pixel-bot{height:76px;width:100%;position:relative;display:flex;justify-content:center;align-items:center;margin:0 auto 7px;animation:pixel-bob 3s ease-in-out infinite}
+.freeai-shell .pixel-head{width:42px;height:31px;position:relative;display:flex;align-items:center;justify-content:center;gap:7px;border:4px solid #e7f1ff;border-radius:7px;background:linear-gradient(145deg,#36598d,#172a4d);box-shadow:0 0 12px #9bcaffaa,0 0 24px #6da8ff55}
+.freeai-shell .pixel-head:before{content:"";position:absolute;top:-9px;left:10px;width:14px;height:4px;background:#e7f1ff;border-radius:2px}
+.freeai-shell .pixel-head i{width:5px;height:7px;background:#eaf6ff;border-radius:1px;box-shadow:0 0 6px #8ec8ff}
+.freeai-shell .pixel-wing{position:absolute;width:13px;height:10px;top:34px;background:#dceaff;clip-path:polygon(0 0,100% 30%,70% 100%,15% 75%);filter:drop-shadow(0 0 4px #9bcaff);animation:wing-flap .65s ease-in-out infinite alternate}
+.freeai-shell .wing-left{left:calc(50% - 43px);transform:rotate(10deg)}
+.freeai-shell .wing-right{right:calc(50% - 43px);transform:scaleX(-1) rotate(10deg)}
+.freeai-shell .pixel-spark{position:absolute;top:11px;left:calc(50% - 40px);font-size:18px;color:#ffc84d;text-shadow:0 0 10px #ffc84d;animation:pixel-twinkle 1.8s ease-in-out infinite}
+.freeai-shell .spark-right{left:auto;right:calc(50% - 42px);top:20px;color:#fff;animation-delay:.8s}
+.freeai-shell .freeai-hero h1{margin:0 0 8px;color:#f4f6fb;font:700 clamp(29px,3vw,39px) 'DM Sans';letter-spacing:-1.8px}
+.freeai-shell .freeai-hero p{max-width:470px;margin:0 auto;color:#aebbd0;font-size:14px;line-height:1.5}
+.freeai-shell .hero-actions{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:16px}
+.freeai-shell .github-cta,.freeai-shell .temporary{height:37px;display:flex;align-items:center;gap:8px;padding:0 15px;border:0;border-radius:22px;font:600 12px 'DM Sans';cursor:pointer}
+.freeai-shell .github-cta{background:#f3f6fc;color:#142137}
+.freeai-shell .temporary{padding:0 2px;background:transparent;color:#e1e8f3}
+.freeai-shell .mode-tabs{display:flex;justify-content:center;gap:8px;margin:20px 0 17px}
+.freeai-shell .mode-tabs button{height:31px;display:flex;align-items:center;gap:6px;padding:0 11px;border:1px solid #34445e;border-radius:18px;background:#17243a;color:#bac7da;font:500 12px 'DM Sans';cursor:pointer}
+.freeai-shell .mode-tabs button.mode-active{background:#4a9df0;border-color:#4a9df0;color:white}
+.freeai-shell .suggestions{width:min(100%,670px);margin:0 auto 15px}
+.freeai-shell .suggestions button{width:100%;height:39px;display:flex;justify-content:space-between;align-items:center;padding:0 2px;border:0;border-bottom:1px solid #2a3950;background:transparent;color:#e9eef7;text-align:left;font:13px 'DM Sans';cursor:pointer}
+.freeai-shell .suggestions button:hover{color:#9dc9ff}
+.freeai-shell .suggestions button span{color:#91a0b7;font-size:16px}
+.freeai-shell .workspace-banner{height:43px;display:flex;align-items:center;gap:9px;margin:13px auto 8px;padding:0 10px;border:1px solid #2c3d58;border-radius:13px;background:#152239;color:#bac7d9;font-size:11px}
+.freeai-shell .banner-label{padding:4px 6px;border-radius:5px;background:#263b59;color:#e5efff;font-size:9px}
+.freeai-shell .workspace-banner strong{color:#f2f5fa;font-size:11px;white-space:nowrap}
+.freeai-shell .workspace-banner>span:not(.banner-label){flex:1}
+.freeai-shell .workspace-banner button{height:28px;padding:0 9px;border:1px solid #3b4f6d;border-radius:8px;background:#1c2d48;color:#eaf1fb;font:500 10px 'DM Sans';white-space:nowrap;cursor:pointer}
+.freeai-shell .composer{width:100%;margin:0 auto;padding:0 10px 9px;border:1px solid #303d54;border-radius:16px;background:#202631;box-shadow:0 12px 32px #0003}
+.freeai-shell .composer-status{height:34px;display:flex;align-items:center;gap:7px;margin:0 -10px;padding:0 12px;border-bottom:1px solid #303d54;border-radius:15px 15px 0 0;background:#17243a;color:#aebbd0;font-size:11px}
+.freeai-shell .composer-status>svg:nth-of-type(2){margin-left:2px}
+.freeai-shell .composer-status button{margin-left:auto;border:0;background:transparent;color:#aebbd0;cursor:pointer}
+.freeai-shell .composer textarea{width:100%;height:74px;min-height:74px;resize:vertical;padding:10px 1px 5px;border:0;outline:0;background:transparent;color:#f3f6fb;font:14px 'DM Sans'}
+.freeai-shell .composer textarea::placeholder{color:#a1aabd}
+.freeai-shell .composer-footer{display:flex;justify-content:space-between;align-items:center}
+.freeai-shell .composer-tools{display:flex;align-items:center;gap:5px}
+.freeai-shell .tool-btn{height:31px;display:flex;align-items:center;gap:6px;padding:0 8px;border:0;border-radius:8px;background:transparent;color:#c0ccde;font:11px 'DM Sans';cursor:pointer}
+.freeai-shell .tool-btn:hover{background:#303a4c;color:white}
+.freeai-shell .send-btn{width:34px;height:34px;border:0;border-radius:10px;background:#f1f5fc;color:#142137;display:grid;place-items:center;cursor:pointer}
+.freeai-shell .disclaimer{margin:auto 0 0;padding-top:13px;color:#8c9ab0;font-size:10px;text-align:center}
+.freeai-shell .notice{margin:9px auto 0;padding:10px 12px;border:1px solid #40516c;border-radius:10px;background:#17243a;color:#dce7f6;font-size:11px;display:flex;justify-content:space-between;gap:12px}
+.freeai-shell .notice button{border:0;background:transparent;color:#dce7f6;cursor:pointer}
+@keyframes pixel-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes wing-flap{from{transform:rotate(7deg) scaleY(.85)}to{transform:rotate(-12deg) scaleY(1.15)}}
+@keyframes pixel-twinkle{0%,100%{opacity:.4;transform:scale(.75)}50%{opacity:1;transform:scale(1.2)}}
+@media(prefers-reduced-motion:reduce){.freeai-shell .pixel-bot,.freeai-shell .pixel-spark,.freeai-shell .pixel-wing{animation:none!important}}
+@media(max-height:780px) and (min-width:761px){.freeai-shell .freeai-home{padding-top:8px}.freeai-shell .pixel-bot{height:62px}.freeai-shell .mode-tabs{margin:14px 0 11px}.freeai-shell .suggestions button{height:35px}.freeai-shell .workspace-banner{height:39px}}
+@media(max-width:760px){
+ .freeai-shell{min-height:100dvh;height:100dvh}
+ .freeai-shell .sidebar{position:fixed;z-index:9;inset:0 auto 0 0;width:267px;flex-basis:267px;box-shadow:18px 0 50px #0009}
+ .freeai-shell .sidebar.collapsed{transform:translateX(-100%);width:267px;flex-basis:267px;padding:12px 9px;border-right:1px solid #26334a}
+ .freeai-shell .topbar{padding:0 10px}
+ .freeai-shell .freeai-home{padding:12px 12px 25px}
+ .freeai-shell .freeai-hero h1{font-size:27px}
+ .freeai-shell .freeai-hero p{font-size:12px}
+ .freeai-shell .workspace-banner{height:auto;min-height:42px;flex-wrap:wrap;padding:7px}
+ .freeai-shell .workspace-banner>span:not(.banner-label){flex-basis:100%}
+ .freeai-shell .composer textarea{height:64px;min-height:64px}
+ .freeai-shell .tool-btn span{display:none}
+ .freeai-shell .help-pill{display:none}
+}
