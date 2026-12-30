@@ -1,25 +1,25 @@
 # SYBANO AI
 
-A responsive AI assistant workspace starter built with Next.js.
+SYBANO AI is a Next.js AI workspace.
 
-## Current status
-This commit creates the initial interface foundation: responsive sidebar, chat home screen, recent-conversation placeholders, tool entry points, and settings navigation.
+## Live AI chat setup
 
-**Important:** AI responses, authentication, persistent chat history, file storage, voice, image generation, plugins, and admin operations are not connected yet. The visible controls currently provide interface/navigation feedback only. They must be connected to real services and tested before production.
+The server-side streaming endpoint is available at `POST /api/chat`. It forwards validated chat messages to the OpenAI Chat Completions API. The API key is read only on the server.
 
-## Run locally
+1. In Vercel, open project `sylai` -> Settings -> Environment Variables.
+2. Add `OPENAI_API_KEY` with your provider key for Production (and Preview if needed).
+3. Optionally set `SYBANO_DEFAULT_MODEL` to a model available to your API account.
+4. Redeploy the production deployment.
+
+Do not put API keys in client-side code or commit them to GitHub.
+
+## Current implementation boundary
+
+The endpoint is ready, but the current chat screen still needs to be connected to it. Authentication, persistent server-side chat history, file storage, voice, image generation, web search, deep research, projects, plugins, scheduled tasks, billing and admin controls require additional provider credentials, database/storage configuration, product decisions and testing. UI controls must not be represented as working until those integrations are connected and verified.
+
+## Local development
+
 ```bash
 npm install
 npm run dev
-``
-
-Open http://localhost:3000.
-
-## Planned integrations
-- Supabase: authentication, database, storage, row-level security.
-- AI provider API: server-side chat and streaming responses.
-- Plugin runtime: approved integrations with scoped permissions.
-- Voice and image services: provider-backed capabilities.
-- Vercel: deployment.
-
-Never commit API keys or secrets. Store them in server-side environment variables and configure them in the hosting provider.
+```
