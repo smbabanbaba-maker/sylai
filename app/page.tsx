@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";\nimport Link from "next/link";
+import { useState } from "react";
+import Link from "next/link";
 import { Activity, AudioLines, BookOpen, Bookmark, ChevronDown, CircleHelp, Code2, Folder, Github, Gauge, Menu, MessageSquare, Mic, Plus, Puzzle, Search, Send, Settings2, Sparkles, SquareDashed, Wrench, X, LoaderCircle } from "lucide-react";
 
 type ChatMessage = { role: "user" | "assistant"; content: string };
